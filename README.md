@@ -9,6 +9,7 @@ This repository is a small collection of experimental computer-vision and termin
   - ASCII webcam viewer
   - offline face tracker using skin-color detection and simple contour filtering
 - `face.py` — standalone face-tracking demo focused on the real-time face detection logic.
+- `attractor.py` — a real-time 3D strange-attractor particle simulation with Braille or ASCII terminal rendering.
 
 ## Face tracker note
 
@@ -51,6 +52,14 @@ To run only the face tracker demo:
 ```bash
 python face.py
 ```
+
+Run the attractor renderer in a terminal:
+
+```bash
+python attractor.py
+```
+
+Choose another attractor or ASCII rendering with `--attractor aizawa` or `--mode ascii`. Press `q` to quit; use `WASD` to rotate, `+`/`-` to zoom, `Space` to pause, and `M` to switch rendering modes. The renderer uses only the Python standard library.
 
 ## Run the C++ donut program
 
